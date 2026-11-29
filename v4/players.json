@@ -4376,6 +4376,30 @@
       }
     },
     {
+      "id": "riff",
+      "name": "Riff",
+      "url": "https://github.com/rootscripts/riff",
+      "sources": {
+        "lin_mpris": [
+          {
+            "service": "chromium",
+            "identity": "Riff"
+          }
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1576455094944145438"
+      }
+    },
+    {
       "id": "rise-media-player",
       "name": "Rise Media Player",
       "url": "https://github.com/Rise-Software/Rise-Media-Player",
@@ -10149,6 +10173,29 @@
         "type": "ico",
         "url": "https://music-presence.github.io/live-test/v4/icons/rhythmbox/tray-menu.5fb7adbeff80.ico",
         "md5": "5fb7adbeff80ccd0c5343d4f3c35e769"
+      }
+    ],
+    "riff": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/riff/logo-128.4bdccd80ed20.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/riff/discord-large-image.b0297ecfd205.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/riff/discord-small-image.ee5088722972.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://music-presence.github.io/live-test/v4/icons/riff/tray-menu.b9aa2931fa00.ico",
+        "md5": "b9aa2931fa003e195d52f2d7db039929"
       }
     ],
     "rise-media-player": [
