@@ -2266,7 +2266,8 @@
           "JellyfinDesktop"
         ],
         "win_smtc": [
-          "JellyfinMediaPlayer.exe"
+          "JellyfinMediaPlayer.exe",
+          "Jellyfin Desktop.exe"
         ],
         "mac_bundle": [
           "tv.jellyfin.player",

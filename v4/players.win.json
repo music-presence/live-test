@@ -1355,7 +1355,8 @@
       "url": "https://jellyfin.org",
       "sources": {
         "win_smtc": [
-          "JellyfinMediaPlayer.exe"
+          "JellyfinMediaPlayer.exe",
+          "Jellyfin Desktop.exe"
         ]
       },
       "attributes": {
