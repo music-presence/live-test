@@ -1478,6 +1478,48 @@
       }
     },
     {
+      "id": "nemesis",
+      "name": "Nemesis",
+      "url": "https://github.com/aevahonin/Nemesis",
+      "sources": {
+        "lin_mpris": [
+          "io.github.aevahonin.Nemesis"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1578732694777368679"
+      }
+    },
+    {
+      "id": "neriplayer-ja-placeholder",
+      "name": "\u97f3\u7406\u97f3\u7406\uff01",
+      "url": "https://neri.kano.kim",
+      "sources": {
+        "web_domain": [
+          "neriplayer.example.com"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1578740323570683936"
+      }
+    },
+    {
       "id": "netease-cloud-music",
       "name": "NetEase Cloud Music",
       "url": "https://music.163.com",
@@ -4267,6 +4309,52 @@
         "type": "ico",
         "url": "https://music-presence.github.io/live-test/v4/icons/navibeat/tray-menu.cfb74e11e07b.ico",
         "md5": "cfb74e11e07bae98c91d1ed1505efb6b"
+      }
+    ],
+    "nemesis": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/nemesis/logo-128.ea6b7e45d0f1.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/nemesis/discord-large-image.c29b428fa424.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/nemesis/discord-small-image.3f567dc6bda1.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://music-presence.github.io/live-test/v4/icons/nemesis/tray-menu.e9c45783e8cc.ico",
+        "md5": "e9c45783e8cce4a8c99859bc4d98f420"
+      }
+    ],
+    "neriplayer-ja-placeholder": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/neriplayer-ja-placeholder/logo-128.faad9ca17444.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/neriplayer-ja-placeholder/discord-large-image.b067d7ceeaea.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/neriplayer-ja-placeholder/discord-small-image.1c48b5d8dc78.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://music-presence.github.io/live-test/v4/icons/neriplayer-ja-placeholder/tray-menu.7d8c87b80780.ico",
+        "md5": "7d8c87b8078039556c3fad6aad64fd40"
       }
     ],
     "netease-cloud-music": [
