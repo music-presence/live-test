@@ -428,7 +428,7 @@
     {
       "id": "astra",
       "name": "Astra",
-      "url": "https://github.com/boof2015/astra",
+      "url": "https://astramusic.dev",
       "sources": {
         "win_smtc": [
           "com.astra.musicplayer"
@@ -2681,6 +2681,30 @@
       ],
       "extra": {
         "discord_application_id": "1382766648888397934"
+      }
+    },
+    {
+      "id": "quantm",
+      "name": "Quantm",
+      "url": "https://github.com/quantm-app/Quantm",
+      "represents": [
+        "soundcloud"
+      ],
+      "sources": {
+        "win_smtc": [
+          "Quantm"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1580334991676547263"
       }
     },
     {
@@ -6528,6 +6552,29 @@
         "type": "ico",
         "url": "https://music-presence.github.io/live-test/v4/icons/qq-music-zh-placeholder/tray-menu.ccd739cf444c.ico",
         "md5": "ccd739cf444ce370dc24e7faad8b28f3"
+      }
+    ],
+    "quantm": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/quantm/logo-128.2515cb1b2e47.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/quantm/discord-large-image.9c8e7513958e.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/quantm/discord-small-image.08228ad14325.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://music-presence.github.io/live-test/v4/icons/quantm/tray-menu.17bd83972818.ico",
+        "md5": "17bd839728185f654d97d68f536b7c41"
       }
     ],
     "rise-media-player": [
