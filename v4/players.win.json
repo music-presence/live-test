@@ -51,6 +51,7 @@
       "url": "https://www.aimp.ru",
       "sources": {
         "win_smtc": [
+          "AIMP",
           "AIMP.exe",
           "AimpSmtc.exe",
           "NimiGames68.AimpSmtc"
@@ -1734,6 +1735,29 @@
       ],
       "extra": {
         "discord_application_id": "1452691320702505154"
+      }
+    },
+    {
+      "id": "micro-music-room",
+      "name": "Micro Music Room",
+      "url": "https://github.com/idzanhr/micro_music_room-v2_rustical",
+      "sources": {
+        "win_smtc": [
+          "IdzanMarko.MicroMusicRoom_6kpxqn9n93b1g!micromusicroom",
+          "IdzanMarko.MicroMusicRoom_6kpxqn9n93b1g!MicroMusicRoom",
+          "IdzanMarko.MicroMusicRoom_6kpxqn9n93b1g!MICROMUSICROOM"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1579590683046453388"
       }
     },
     {
@@ -5607,6 +5631,29 @@
         "type": "ico",
         "url": "https://music-presence.github.io/live-test/v4/icons/metrolist/tray-menu.eb714a500175.ico",
         "md5": "eb714a500175223b83ee882a477a0e16"
+      }
+    ],
+    "micro-music-room": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/micro-music-room/logo-128.b2496ec0e133.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/micro-music-room/discord-large-image.c58290e092d6.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/micro-music-room/discord-small-image.1ca2009159f4.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://music-presence.github.io/live-test/v4/icons/micro-music-room/tray-menu.fde2671f5703.ico",
+        "md5": "fde2671f5703a454b227ac8427ddb12b"
       }
     ],
     "miniradioplayer": [

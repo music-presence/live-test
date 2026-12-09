@@ -2174,6 +2174,30 @@
       }
     },
     {
+      "id": "ringomusic",
+      "name": "RingoMusic",
+      "url": "https://github.com/MedaiP90/RingoMusic",
+      "represents": [
+        "apple-music"
+      ],
+      "sources": {
+        "lin_mpris": [
+          "RingoMusic"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1580169273790304296"
+      }
+    },
+    {
       "id": "rox",
       "name": "rox",
       "url": "https://rox.music",
@@ -4999,6 +5023,29 @@
         "type": "ico",
         "url": "https://music-presence.github.io/live-test/v4/icons/riff/tray-menu.b9aa2931fa00.ico",
         "md5": "b9aa2931fa003e195d52f2d7db039929"
+      }
+    ],
+    "ringomusic": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/ringomusic/logo-128.31465f9cfd61.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/ringomusic/discord-large-image.48949fae2237.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/ringomusic/discord-small-image.4534864f9e3d.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://music-presence.github.io/live-test/v4/icons/ringomusic/tray-menu.7023d8991335.ico",
+        "md5": "7023d8991335ddfd1a2743f39a7b65c6"
       }
     ],
     "rox": [
