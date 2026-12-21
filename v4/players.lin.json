@@ -2264,6 +2264,30 @@
       }
     },
     {
+      "id": "scratter",
+      "name": "Scratter",
+      "url": "https://github.com/scratterapp/scratter",
+      "represents": [
+        "apple-music"
+      ],
+      "sources": {
+        "lin_mpris": [
+          "scratter"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1584524878189436988"
+      }
+    },
+    {
       "id": "seanime",
       "name": "Seanime",
       "url": "https://seanime.app",
@@ -5211,6 +5235,29 @@
         "type": "ico",
         "url": "https://music-presence.github.io/live-test/v4/icons/sayonara/tray-menu.3f8b860462d4.ico",
         "md5": "3f8b860462d4df3272eabc06055553df"
+      }
+    ],
+    "scratter": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/scratter/logo-128.9b74e1b9f719.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/scratter/discord-large-image.80f9c5fa4079.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/scratter/discord-small-image.c2e23d2c224c.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://music-presence.github.io/live-test/v4/icons/scratter/tray-menu.c8cac1daf4c7.ico",
+        "md5": "c8cac1daf4c72623531367d9200d0cd6"
       }
     ],
     "seanime": [

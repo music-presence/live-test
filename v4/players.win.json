@@ -1700,7 +1700,8 @@
       "url": "https://store.steampowered.com/app/4578490/Mei_Music",
       "sources": {
         "win_smtc": [
-          "com.meimusic.desktop"
+          "com.meimusic.desktop",
+          "Mei Music.exe"
         ]
       },
       "attributes": {
