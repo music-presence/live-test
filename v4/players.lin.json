@@ -2771,6 +2771,30 @@
       }
     },
     {
+      "id": "uzumaki",
+      "name": "Uzumaki",
+      "url": "https://getuzumaki.app",
+      "represents": [
+        "apple-music"
+      ],
+      "sources": {
+        "lin_mpris": [
+          "uzumaki"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1582692877530693683"
+      }
+    },
+    {
       "id": "vacuumtube",
       "name": "VacuumTube",
       "url": "https://github.com/shy1132/VacuumTube",
@@ -2974,6 +2998,30 @@
       "extra": {
         "discord_application_id": "1247847788302172273",
         "fluxer_emoji_id": "1549773256783822848"
+      }
+    },
+    {
+      "id": "ytm-rs",
+      "name": "ytm-rs",
+      "url": "https://grapedjuice.github.io/ytm-rs",
+      "represents": [
+        "youtube-music"
+      ],
+      "sources": {
+        "lin_mpris": [
+          "ytm_rs"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1577674934115639406"
       }
     },
     {
@@ -5601,6 +5649,29 @@
         "md5": "92c3fb6686d21b33a95e76eaa73eb902"
       }
     ],
+    "uzumaki": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/uzumaki/logo-128.4ebef251abdc.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/uzumaki/discord-large-image.7977352dc6fa.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/uzumaki/discord-small-image.b7cbfc306b8a.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://music-presence.github.io/live-test/v4/icons/uzumaki/tray-menu.b4523553d202.ico",
+        "md5": "b4523553d202cb7ae5840215cb2ddb24"
+      }
+    ],
     "vacuumtube": [
       {
         "label": "logo-128",
@@ -5783,6 +5854,29 @@
         "type": "ico",
         "url": "https://music-presence.github.io/live-test/v4/icons/youtube-music/tray-menu.762ce1328862.ico",
         "md5": "762ce13288626a30e4635f41b8f3ae23"
+      }
+    ],
+    "ytm-rs": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/ytm-rs/logo-128.7df4b6ccd944.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/ytm-rs/discord-large-image.f447ab7d5510.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/ytm-rs/discord-small-image.d623747b9052.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://music-presence.github.io/live-test/v4/icons/ytm-rs/tray-menu.72019c9b9a08.ico",
+        "md5": "72019c9b9a08c72f13758f688a5c63c0"
       }
     ],
     "zuno": [

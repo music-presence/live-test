@@ -940,6 +940,29 @@
       }
     },
     {
+      "id": "energy-media-player",
+      "name": "Energy Media Player",
+      "url": "https://apps.microsoft.com/detail/9p9zh5fl1bfk",
+      "sources": {
+        "win_smtc": [
+          "6615IvanDimitrov89.EnergyPlayer_1gdjqnh0agk8c!app",
+          "6615IvanDimitrov89.EnergyPlayer_1gdjqnh0agk8c!App",
+          "6615IvanDimitrov89.EnergyPlayer_1gdjqnh0agk8c!APP"
+        ]
+      },
+      "attributes": {
+        "pure": false,
+        "service": false
+      },
+      "content": [
+        "video",
+        "audio"
+      ],
+      "extra": {
+        "discord_application_id": "1584270076528558216"
+      }
+    },
+    {
       "id": "esound",
       "name": "eSound",
       "url": "https://esound.app",
@@ -2795,6 +2818,27 @@
       }
     },
     {
+      "id": "rustmusic",
+      "name": "RustMusic",
+      "url": "https://rustmusic.dev",
+      "sources": {
+        "win_smtc": [
+          "rustmusic.exe"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1582025934612078683"
+      }
+    },
+    {
       "id": "salt-player",
       "name": "Salt Player",
       "url": "https://moriafly.com/program/spw",
@@ -2838,6 +2882,30 @@
       ],
       "extra": {
         "discord_application_id": "1316704754935660544"
+      }
+    },
+    {
+      "id": "scratter",
+      "name": "Scratter",
+      "url": "https://github.com/scratterapp/scratter",
+      "represents": [
+        "apple-music"
+      ],
+      "sources": {
+        "win_smtc": [
+          "scratter.app"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1584524878189436988"
       }
     },
     {
@@ -3685,7 +3753,8 @@
       "url": "https://waveflow.app",
       "sources": {
         "win_smtc": [
-          "app.waveflow"
+          "app.waveflow",
+          "waveflow.exe"
         ]
       },
       "attributes": {
@@ -4896,6 +4965,29 @@
         "type": "ico",
         "url": "https://music-presence.github.io/live-test/v4/icons/emby/tray-menu.1b52f3fe0d54.ico",
         "md5": "1b52f3fe0d54cdd5061eec44dd29d117"
+      }
+    ],
+    "energy-media-player": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/energy-media-player/logo-128.fc92af3c45f2.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/energy-media-player/discord-large-image.86156183e13d.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/energy-media-player/discord-small-image.7cc5bd86e916.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://music-presence.github.io/live-test/v4/icons/energy-media-player/tray-menu.c91b20663aa5.ico",
+        "md5": "c91b20663aa5a2d3d3d3aa51686ac4c5"
       }
     ],
     "esound": [
@@ -6669,6 +6761,29 @@
         "md5": "6eecf4f22ca1ea4c19214f67adc73398"
       }
     ],
+    "rustmusic": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/rustmusic/logo-128.988b586980f6.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/rustmusic/discord-large-image.e54d336f910a.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/rustmusic/discord-small-image.02a7f1ca42e0.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://music-presence.github.io/live-test/v4/icons/rustmusic/tray-menu.74773766602e.ico",
+        "md5": "74773766602ef4c5acdfdbf2a1a8762a"
+      }
+    ],
     "salt-player": [
       {
         "label": "logo-128",
@@ -6713,6 +6828,29 @@
         "type": "ico",
         "url": "https://music-presence.github.io/live-test/v4/icons/saturn/tray-menu.a46d2e4ab1bb.ico",
         "md5": "a46d2e4ab1bb7fc95a1d8e275c74a50d"
+      }
+    ],
+    "scratter": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/scratter/logo-128.9b74e1b9f719.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/scratter/discord-large-image.80f9c5fa4079.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/scratter/discord-small-image.c2e23d2c224c.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://music-presence.github.io/live-test/v4/icons/scratter/tray-menu.c8cac1daf4c7.ico",
+        "md5": "c8cac1daf4c72623531367d9200d0cd6"
       }
     ],
     "screenbox": [
@@ -7478,23 +7616,23 @@
       {
         "label": "logo-128",
         "type": "png",
-        "url": "https://music-presence.github.io/live-test/v4/icons/waveflow/logo-128.ed6a425e4b28.png"
+        "url": "https://music-presence.github.io/live-test/v4/icons/waveflow/logo-128.9f008f393846.png"
       },
       {
         "label": "discord-large-image",
         "type": "png",
-        "url": "https://music-presence.github.io/live-test/v4/icons/waveflow/discord-large-image.48295e7fe11e.png"
+        "url": "https://music-presence.github.io/live-test/v4/icons/waveflow/discord-large-image.28b9b20f88e1.png"
       },
       {
         "label": "discord-small-image",
         "type": "png",
-        "url": "https://music-presence.github.io/live-test/v4/icons/waveflow/discord-small-image.81ca64282c09.png"
+        "url": "https://music-presence.github.io/live-test/v4/icons/waveflow/discord-small-image.6a10580dc934.png"
       },
       {
         "label": "tray-menu",
         "type": "ico",
-        "url": "https://music-presence.github.io/live-test/v4/icons/waveflow/tray-menu.9662ada465c4.ico",
-        "md5": "9662ada465c4a8c5457bad22ed8f545c"
+        "url": "https://music-presence.github.io/live-test/v4/icons/waveflow/tray-menu.d2304edf905b.ico",
+        "md5": "d2304edf905b2fa601456011da10f777"
       }
     ],
     "webminidisc": [
