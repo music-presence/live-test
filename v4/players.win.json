@@ -3924,6 +3924,31 @@
       }
     },
     {
+      "id": "xebrine",
+      "name": "Xebrine",
+      "url": "https://xebrine.com",
+      "sources": {
+        "win_smtc": [
+          "com.exerinity.xebrine",
+          "Xebrine.exe"
+        ],
+        "web_domain": [
+          "xebrine.com"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1584681123034828932"
+      }
+    },
+    {
       "id": "yandex-music",
       "name": "Yandex Music",
       "url": "https://music.yandex.com",
@@ -7794,6 +7819,29 @@
         "type": "ico",
         "url": "https://music-presence.github.io/live-test/v4/icons/wora/tray-menu.22ea26b3ee16.ico",
         "md5": "22ea26b3ee16df09693d23296bac2ff7"
+      }
+    ],
+    "xebrine": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/xebrine/logo-128.19350aef9360.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/xebrine/discord-large-image.290a72717cf9.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/xebrine/discord-small-image.dc4f0da51b1e.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://music-presence.github.io/live-test/v4/icons/xebrine/tray-menu.c245f197cc36.ico",
+        "md5": "c245f197cc36c05e3df5feebf14190b2"
       }
     ],
     "yandex-music": [
