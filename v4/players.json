@@ -479,7 +479,7 @@
             "caveat": "windows_app_metadata_malformed"
           },
           {
-            "app_user_model_id": "AppleInc.AppleMusicWin_nzyj5cx40ttqa!APP",
+            "app_user_model_id": "AppleInc.AppleMusicWin_nzyj5cx40ttqa!app",
             "caveat": "windows_app_metadata_malformed"
           },
           {
@@ -487,7 +487,7 @@
             "caveat": "windows_app_metadata_malformed"
           },
           {
-            "app_user_model_id": "AppleInc.AppleMusicWin_nzyj5cx40ttqa!app",
+            "app_user_model_id": "AppleInc.AppleMusicWin_nzyj5cx40ttqa!APP",
             "caveat": "windows_app_metadata_malformed"
           },
           {
@@ -504,7 +504,7 @@
             "caveat": "web_app_playback_info_inaccurate"
           },
           {
-            "app_user_model_id": "music.apple.com-A5F611C_7vh1tm7h3g5s0!APP",
+            "app_user_model_id": "music.apple.com-A5F611C_7vh1tm7h3g5s0!app",
             "caveat": "web_app_playback_info_inaccurate"
           },
           {
@@ -512,7 +512,7 @@
             "caveat": "web_app_playback_info_inaccurate"
           },
           {
-            "app_user_model_id": "music.apple.com-A5F611C_7vh1tm7h3g5s0!app",
+            "app_user_model_id": "music.apple.com-A5F611C_7vh1tm7h3g5s0!APP",
             "caveat": "web_app_playback_info_inaccurate"
           }
         ],
@@ -932,9 +932,9 @@
       "url": "https://chillhop.com",
       "sources": {
         "win_smtc": [
-          "app.chillhop.com-336B278F_faxm46sd83344!APP",
+          "app.chillhop.com-336B278F_faxm46sd83344!app",
           "app.chillhop.com-336B278F_faxm46sd83344!App",
-          "app.chillhop.com-336B278F_faxm46sd83344!app"
+          "app.chillhop.com-336B278F_faxm46sd83344!APP"
         ],
         "web_domain": [
           "chillhop.com",
@@ -1885,9 +1885,9 @@
       "url": "https://freefy.app",
       "sources": {
         "win_smtc": [
-          "freefy.app-D0AFEF82_k2e4xhrwjmg1j!APP",
-          "freefy.app-D0AFEF82_k2e4xhrwjmg1j!App",
           "freefy.app-D0AFEF82_k2e4xhrwjmg1j!app",
+          "freefy.app-D0AFEF82_k2e4xhrwjmg1j!App",
+          "freefy.app-D0AFEF82_k2e4xhrwjmg1j!APP",
           "electron.app.Freefy"
         ],
         "web_domain": [
@@ -3295,9 +3295,9 @@
       "url": "https://apps.microsoft.com/detail/9p6v0d62d4bq",
       "sources": {
         "win_smtc": [
-          "47059JimmyLin.Musicloud_xyw7tsdk3xz7m!APP",
+          "47059JimmyLin.Musicloud_xyw7tsdk3xz7m!app",
           "47059JimmyLin.Musicloud_xyw7tsdk3xz7m!App",
-          "47059JimmyLin.Musicloud_xyw7tsdk3xz7m!app"
+          "47059JimmyLin.Musicloud_xyw7tsdk3xz7m!APP"
         ]
       },
       "attributes": {
