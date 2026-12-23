@@ -120,9 +120,9 @@
       "url": "https://www.airserver.com",
       "sources": {
         "win_smtc": [
-          "F3F176BD.AirServer_p8qzvses5c8me!airserver.desktop",
           "F3F176BD.AirServer_p8qzvses5c8me!AirServer.Desktop",
-          "F3F176BD.AirServer_p8qzvses5c8me!AIRSERVER.DESKTOP"
+          "F3F176BD.AirServer_p8qzvses5c8me!AIRSERVER.DESKTOP",
+          "F3F176BD.AirServer_p8qzvses5c8me!airserver.desktop"
         ]
       },
       "attributes": {
@@ -168,13 +168,13 @@
       "sources": {
         "win_smtc": [
           "Amazon Music.exe",
-          "AmazonMobileLLC.AmazonMusic_kc6t79cpj4tp0!amazonmobilellc.amazonmusic",
           "AmazonMobileLLC.AmazonMusic_kc6t79cpj4tp0!AmazonMobileLLC.AmazonMusic",
           "AmazonMobileLLC.AmazonMusic_kc6t79cpj4tp0!AMAZONMOBILELLC.AMAZONMUSIC",
+          "AmazonMobileLLC.AmazonMusic_kc6t79cpj4tp0!amazonmobilellc.amazonmusic",
           "Amazon.Music",
-          "music.amazon.com-A4232AAE_pwn81ww419gp8!app",
           "music.amazon.com-A4232AAE_pwn81ww419gp8!App",
-          "music.amazon.com-A4232AAE_pwn81ww419gp8!APP"
+          "music.amazon.com-A4232AAE_pwn81ww419gp8!APP",
+          "music.amazon.com-A4232AAE_pwn81ww419gp8!app"
         ],
         "mac_bundle": [
           "com.amazon.music"
@@ -479,11 +479,11 @@
             "caveat": "windows_app_metadata_malformed"
           },
           {
-            "app_user_model_id": "AppleInc.AppleMusicWin_nzyj5cx40ttqa!APP",
+            "app_user_model_id": "AppleInc.AppleMusicWin_nzyj5cx40ttqa!App",
             "caveat": "windows_app_metadata_malformed"
           },
           {
-            "app_user_model_id": "AppleInc.AppleMusicWin_nzyj5cx40ttqa!App",
+            "app_user_model_id": "AppleInc.AppleMusicWin_nzyj5cx40ttqa!APP",
             "caveat": "windows_app_metadata_malformed"
           },
           {
@@ -504,11 +504,11 @@
             "caveat": "web_app_playback_info_inaccurate"
           },
           {
-            "app_user_model_id": "music.apple.com-A5F611C_7vh1tm7h3g5s0!APP",
+            "app_user_model_id": "music.apple.com-A5F611C_7vh1tm7h3g5s0!App",
             "caveat": "web_app_playback_info_inaccurate"
           },
           {
-            "app_user_model_id": "music.apple.com-A5F611C_7vh1tm7h3g5s0!App",
+            "app_user_model_id": "music.apple.com-A5F611C_7vh1tm7h3g5s0!APP",
             "caveat": "web_app_playback_info_inaccurate"
           },
           {
@@ -836,9 +836,9 @@
       "url": "https://github.com/jayfunc/BetterLyrics",
       "sources": {
         "win_smtc": [
-          "37412.BetterLyrics_rd1g0rsrrtxw8!app",
           "37412.BetterLyrics_rd1g0rsrrtxw8!App",
-          "37412.BetterLyrics_rd1g0rsrrtxw8!APP"
+          "37412.BetterLyrics_rd1g0rsrrtxw8!APP",
+          "37412.BetterLyrics_rd1g0rsrrtxw8!app"
         ]
       },
       "attributes": {
@@ -932,8 +932,8 @@
       "url": "https://chillhop.com",
       "sources": {
         "win_smtc": [
-          "app.chillhop.com-336B278F_faxm46sd83344!APP",
           "app.chillhop.com-336B278F_faxm46sd83344!App",
+          "app.chillhop.com-336B278F_faxm46sd83344!APP",
           "app.chillhop.com-336B278F_faxm46sd83344!app"
         ],
         "web_domain": [
@@ -994,12 +994,12 @@
         ],
         "win_smtc": [
           "Cider.exe",
-          "CiderCollective.Cider_a6qxe093bx5xj!app",
           "CiderCollective.Cider_a6qxe093bx5xj!App",
           "CiderCollective.Cider_a6qxe093bx5xj!APP",
-          "27554FireDevElijahKlauman.CiderEA_270bejk4xgzqp!app",
+          "CiderCollective.Cider_a6qxe093bx5xj!app",
           "27554FireDevElijahKlauman.CiderEA_270bejk4xgzqp!App",
           "27554FireDevElijahKlauman.CiderEA_270bejk4xgzqp!APP",
+          "27554FireDevElijahKlauman.CiderEA_270bejk4xgzqp!app",
           "CiderCollective.Cider"
         ],
         "lin_mpris": [
@@ -1210,9 +1210,9 @@
         "win_smtc": [
           "Deezer.exe",
           "com.deezer.deezer-desktop",
-          "Deezer.62021768415AF_q7m17pa7q8kj0!deezer.music",
           "Deezer.62021768415AF_q7m17pa7q8kj0!Deezer.Music",
-          "Deezer.62021768415AF_q7m17pa7q8kj0!DEEZER.MUSIC"
+          "Deezer.62021768415AF_q7m17pa7q8kj0!DEEZER.MUSIC",
+          "Deezer.62021768415AF_q7m17pa7q8kj0!deezer.music"
         ],
         "mac_bundle": [
           "com.deezer.deezer-desktop"
@@ -1470,9 +1470,9 @@
       "url": "https://emby.media",
       "sources": {
         "win_smtc": [
-          "EmbyMedia.EmbyTheater_svmepx4c03f7m!app",
           "EmbyMedia.EmbyTheater_svmepx4c03f7m!App",
-          "EmbyMedia.EmbyTheater_svmepx4c03f7m!APP"
+          "EmbyMedia.EmbyTheater_svmepx4c03f7m!APP",
+          "EmbyMedia.EmbyTheater_svmepx4c03f7m!app"
         ]
       },
       "attributes": {
@@ -1493,9 +1493,9 @@
       "url": "https://apps.microsoft.com/detail/9p9zh5fl1bfk",
       "sources": {
         "win_smtc": [
-          "6615IvanDimitrov89.EnergyPlayer_1gdjqnh0agk8c!app",
           "6615IvanDimitrov89.EnergyPlayer_1gdjqnh0agk8c!App",
-          "6615IvanDimitrov89.EnergyPlayer_1gdjqnh0agk8c!APP"
+          "6615IvanDimitrov89.EnergyPlayer_1gdjqnh0agk8c!APP",
+          "6615IvanDimitrov89.EnergyPlayer_1gdjqnh0agk8c!app"
         ]
       },
       "attributes": {
@@ -1517,9 +1517,9 @@
       "sources": {
         "win_smtc": [
           "com.earlystudio.esound",
-          "SpicySparks.eSoundMusic_36wb9nbggdj94!esoundmusic",
           "SpicySparks.eSoundMusic_36wb9nbggdj94!eSoundMusic",
           "SpicySparks.eSoundMusic_36wb9nbggdj94!ESOUNDMUSIC",
+          "SpicySparks.eSoundMusic_36wb9nbggdj94!esoundmusic",
           "eSound Music.exe"
         ]
       },
@@ -1757,9 +1757,9 @@
       "url": "https://luandersonn.com/fluentcast",
       "sources": {
         "win_smtc": [
-          "1664LuandersonnAirton.FluentCast_0srnedvzndzw6!app",
           "1664LuandersonnAirton.FluentCast_0srnedvzndzw6!App",
-          "1664LuandersonnAirton.FluentCast_0srnedvzndzw6!APP"
+          "1664LuandersonnAirton.FluentCast_0srnedvzndzw6!APP",
+          "1664LuandersonnAirton.FluentCast_0srnedvzndzw6!app"
         ]
       },
       "attributes": {
@@ -1783,9 +1783,9 @@
       ],
       "sources": {
         "win_smtc": [
-          "55968SamsidGameStudios.FocalSonic_r9j5xrxak4zje!focalsonic",
           "55968SamsidGameStudios.FocalSonic_r9j5xrxak4zje!FocalSonic",
-          "55968SamsidGameStudios.FocalSonic_r9j5xrxak4zje!FOCALSONIC"
+          "55968SamsidGameStudios.FocalSonic_r9j5xrxak4zje!FOCALSONIC",
+          "55968SamsidGameStudios.FocalSonic_r9j5xrxak4zje!focalsonic"
         ]
       },
       "attributes": {
@@ -1806,9 +1806,9 @@
       "url": "https://focus.music",
       "sources": {
         "win_smtc": [
-          "focus.music-8C2628DE_930v1qr4esn20!app",
           "focus.music-8C2628DE_930v1qr4esn20!App",
-          "focus.music-8C2628DE_930v1qr4esn20!APP"
+          "focus.music-8C2628DE_930v1qr4esn20!APP",
+          "focus.music-8C2628DE_930v1qr4esn20!app"
         ]
       },
       "attributes": {
@@ -1885,8 +1885,8 @@
       "url": "https://freefy.app",
       "sources": {
         "win_smtc": [
-          "freefy.app-D0AFEF82_k2e4xhrwjmg1j!APP",
           "freefy.app-D0AFEF82_k2e4xhrwjmg1j!App",
+          "freefy.app-D0AFEF82_k2e4xhrwjmg1j!APP",
           "freefy.app-D0AFEF82_k2e4xhrwjmg1j!app",
           "electron.app.Freefy"
         ],
@@ -2024,9 +2024,9 @@
       "url": "https://groverpodcasts.com",
       "sources": {
         "win_smtc": [
-          "14610MatheusI.M.GroovePodcast_jx8kt06yv8vw6!app",
           "14610MatheusI.M.GroovePodcast_jx8kt06yv8vw6!App",
-          "14610MatheusI.M.GroovePodcast_jx8kt06yv8vw6!APP"
+          "14610MatheusI.M.GroovePodcast_jx8kt06yv8vw6!APP",
+          "14610MatheusI.M.GroovePodcast_jx8kt06yv8vw6!app"
         ]
       },
       "attributes": {
@@ -2288,9 +2288,9 @@
         "win_smtc": [
           "iTunes.exe",
           "iTunes.SMTC.exe",
-          "49586DaveAntoine.MediaControllerforiTunes_9bzempp7dntjg!app",
           "49586DaveAntoine.MediaControllerforiTunes_9bzempp7dntjg!App",
-          "49586DaveAntoine.MediaControllerforiTunes_9bzempp7dntjg!APP"
+          "49586DaveAntoine.MediaControllerforiTunes_9bzempp7dntjg!APP",
+          "49586DaveAntoine.MediaControllerforiTunes_9bzempp7dntjg!app"
         ]
       },
       "attributes": {
@@ -2367,9 +2367,9 @@
       "url": "https://www.jiosaavn.com",
       "sources": {
         "win_smtc": [
-          "Saavn.SaavnMusicRadio_ax02tpqam95xr!app",
           "Saavn.SaavnMusicRadio_ax02tpqam95xr!App",
-          "Saavn.SaavnMusicRadio_ax02tpqam95xr!APP"
+          "Saavn.SaavnMusicRadio_ax02tpqam95xr!APP",
+          "Saavn.SaavnMusicRadio_ax02tpqam95xr!app"
         ],
         "web_domain": [
           "jiosaavn.com"
@@ -2740,9 +2740,9 @@
       "sources": {
         "win_smtc": [
           "com.musicapp.lyra",
-          "AlessandroGerelli.LyraMusic_6tzwxm0crfkde!lyramusic",
           "AlessandroGerelli.LyraMusic_6tzwxm0crfkde!LyraMusic",
-          "AlessandroGerelli.LyraMusic_6tzwxm0crfkde!LYRAMUSIC"
+          "AlessandroGerelli.LyraMusic_6tzwxm0crfkde!LYRAMUSIC",
+          "AlessandroGerelli.LyraMusic_6tzwxm0crfkde!lyramusic"
         ]
       },
       "attributes": {
@@ -2903,9 +2903,9 @@
       "url": "https://github.com/idzanhr/micro_music_room-v2_rustical",
       "sources": {
         "win_smtc": [
-          "IdzanMarko.MicroMusicRoom_6kpxqn9n93b1g!micromusicroom",
           "IdzanMarko.MicroMusicRoom_6kpxqn9n93b1g!MicroMusicRoom",
-          "IdzanMarko.MicroMusicRoom_6kpxqn9n93b1g!MICROMUSICROOM"
+          "IdzanMarko.MicroMusicRoom_6kpxqn9n93b1g!MICROMUSICROOM",
+          "IdzanMarko.MicroMusicRoom_6kpxqn9n93b1g!micromusicroom"
         ]
       },
       "attributes": {
@@ -2926,9 +2926,9 @@
       "url": "https://www.miniradioplayer.net",
       "sources": {
         "win_smtc": [
-          "28287mfYSoftware.MiniRadioPlayer_wvfna79ywx00a!app",
           "28287mfYSoftware.MiniRadioPlayer_wvfna79ywx00a!App",
-          "28287mfYSoftware.MiniRadioPlayer_wvfna79ywx00a!APP"
+          "28287mfYSoftware.MiniRadioPlayer_wvfna79ywx00a!APP",
+          "28287mfYSoftware.MiniRadioPlayer_wvfna79ywx00a!app"
         ]
       },
       "attributes": {
@@ -3223,9 +3223,9 @@
       "url": "https://apps.microsoft.com/detail/9nblggh68lmn",
       "sources": {
         "win_smtc": [
-          "15571neosonne.Musbox_qxsn2b5e40q52!app",
           "15571neosonne.Musbox_qxsn2b5e40q52!App",
-          "15571neosonne.Musbox_qxsn2b5e40q52!APP"
+          "15571neosonne.Musbox_qxsn2b5e40q52!APP",
+          "15571neosonne.Musbox_qxsn2b5e40q52!app"
         ]
       },
       "attributes": {
@@ -3247,9 +3247,9 @@
       "sources": {
         "win_smtc": [
           "MusicBee.exe",
-          "50072StevenMayall.MusicBee_kcr266et74avj!musicbeepackage",
           "50072StevenMayall.MusicBee_kcr266et74avj!MusicBeePackage",
           "50072StevenMayall.MusicBee_kcr266et74avj!MUSICBEEPACKAGE",
+          "50072StevenMayall.MusicBee_kcr266et74avj!musicbeepackage",
           "HALRAD.MBXHub.MusicBee"
         ],
         "lin_mpris": [
@@ -3295,8 +3295,8 @@
       "url": "https://apps.microsoft.com/detail/9p6v0d62d4bq",
       "sources": {
         "win_smtc": [
-          "47059JimmyLin.Musicloud_xyw7tsdk3xz7m!APP",
           "47059JimmyLin.Musicloud_xyw7tsdk3xz7m!App",
+          "47059JimmyLin.Musicloud_xyw7tsdk3xz7m!APP",
           "47059JimmyLin.Musicloud_xyw7tsdk3xz7m!app"
         ]
       },
@@ -3556,9 +3556,9 @@
       "url": "https://www.netflix.com",
       "sources": {
         "win_smtc": [
-          "4DF9E0F8.Netflix_mcm4njqhnhss8!netflix.app",
           "4DF9E0F8.Netflix_mcm4njqhnhss8!Netflix.App",
-          "4DF9E0F8.Netflix_mcm4njqhnhss8!NETFLIX.APP"
+          "4DF9E0F8.Netflix_mcm4njqhnhss8!NETFLIX.APP",
+          "4DF9E0F8.Netflix_mcm4njqhnhss8!netflix.app"
         ],
         "web_domain": [
           "netflix.com"
@@ -3586,9 +3586,9 @@
       "sources": {
         "win_smtc": [
           "neutronmp.exe",
-          "NeutronCodeLimited.NeutronMusicPlayer_63vf3jxagy284!app",
           "NeutronCodeLimited.NeutronMusicPlayer_63vf3jxagy284!App",
-          "NeutronCodeLimited.NeutronMusicPlayer_63vf3jxagy284!APP"
+          "NeutronCodeLimited.NeutronMusicPlayer_63vf3jxagy284!APP",
+          "NeutronCodeLimited.NeutronMusicPlayer_63vf3jxagy284!app"
         ]
       },
       "attributes": {
@@ -3630,9 +3630,9 @@
       "url": "https://apps.microsoft.com/detail/9nblggh67n4f",
       "sources": {
         "win_smtc": [
-          "60490polApki.Next-Player_4j2bpc236qkhp!app",
           "60490polApki.Next-Player_4j2bpc236qkhp!App",
-          "60490polApki.Next-Player_4j2bpc236qkhp!APP"
+          "60490polApki.Next-Player_4j2bpc236qkhp!APP",
+          "60490polApki.Next-Player_4j2bpc236qkhp!app"
         ]
       },
       "attributes": {
@@ -3906,12 +3906,12 @@
           "com.pandora.music",
           "com.pandora.app",
           "electron.app.Pandora",
-          "www.pandora.com-E52CFF50_nv5nhcy212296!app",
           "www.pandora.com-E52CFF50_nv5nhcy212296!App",
           "www.pandora.com-E52CFF50_nv5nhcy212296!APP",
-          "PandoraMediaInc.29680B314EFC2_n619g4d5j0fnw!app",
+          "www.pandora.com-E52CFF50_nv5nhcy212296!app",
           "PandoraMediaInc.29680B314EFC2_n619g4d5j0fnw!App",
-          "PandoraMediaInc.29680B314EFC2_n619g4d5j0fnw!APP"
+          "PandoraMediaInc.29680B314EFC2_n619g4d5j0fnw!APP",
+          "PandoraMediaInc.29680B314EFC2_n619g4d5j0fnw!app"
         ],
         "web_domain": [
           "pandora.com"
@@ -4087,9 +4087,9 @@
         "win_smtc": [
           "com.squirrel.pocket_casts_desktop.PocketCasts",
           "Pocket Casts.exe",
-          "ShiftyJelly.PocketCastsDesktop_jr8twj5yc2snp!pocketcasts",
           "ShiftyJelly.PocketCastsDesktop_jr8twj5yc2snp!PocketCasts",
-          "ShiftyJelly.PocketCastsDesktop_jr8twj5yc2snp!POCKETCASTS"
+          "ShiftyJelly.PocketCastsDesktop_jr8twj5yc2snp!POCKETCASTS",
+          "ShiftyJelly.PocketCastsDesktop_jr8twj5yc2snp!pocketcasts"
         ],
         "mac_bundle": [
           "com.electron.pocket-casts"
@@ -4117,9 +4117,9 @@
       "sources": {
         "win_smtc": [
           "Podurama.exe",
-          "19255Podurama.PoduramaPodcastPlayer_mzk0fqtz9gcs8!app",
           "19255Podurama.PoduramaPodcastPlayer_mzk0fqtz9gcs8!App",
-          "19255Podurama.PoduramaPodcastPlayer_mzk0fqtz9gcs8!APP"
+          "19255Podurama.PoduramaPodcastPlayer_mzk0fqtz9gcs8!APP",
+          "19255Podurama.PoduramaPodcastPlayer_mzk0fqtz9gcs8!app"
         ],
         "web_domain": [
           "podurama.com"
@@ -4626,9 +4626,9 @@
       "url": "https://github.com/Rise-Software/Rise-Media-Player",
       "sources": {
         "win_smtc": [
-          "60499RiseSoftware.RiseMediaPlayer_3kvj791xg7kd0!app",
           "60499RiseSoftware.RiseMediaPlayer_3kvj791xg7kd0!App",
-          "60499RiseSoftware.RiseMediaPlayer_3kvj791xg7kd0!APP"
+          "60499RiseSoftware.RiseMediaPlayer_3kvj791xg7kd0!APP",
+          "60499RiseSoftware.RiseMediaPlayer_3kvj791xg7kd0!app"
         ]
       },
       "attributes": {
@@ -4858,9 +4858,9 @@
       "url": "https://github.com/huynhsontung/Screenbox",
       "sources": {
         "win_smtc": [
-          "18496Starpine.Screenbox_rm8wvch11q4my!app",
           "18496Starpine.Screenbox_rm8wvch11q4my!App",
-          "18496Starpine.Screenbox_rm8wvch11q4my!APP"
+          "18496Starpine.Screenbox_rm8wvch11q4my!APP",
+          "18496Starpine.Screenbox_rm8wvch11q4my!app"
         ]
       },
       "attributes": {
@@ -5270,15 +5270,15 @@
       "url": "https://soundcloud.com",
       "sources": {
         "win_smtc": [
-          "SoundcloudLtd.SoundCloudforWindowsBeta_2xc63xn306dnw!app",
           "SoundcloudLtd.SoundCloudforWindowsBeta_2xc63xn306dnw!App",
           "SoundcloudLtd.SoundCloudforWindowsBeta_2xc63xn306dnw!APP",
-          "SoundcloudLtd.SoundCloud-MusicAudio_2xc63xn306dnw!app",
+          "SoundcloudLtd.SoundCloudforWindowsBeta_2xc63xn306dnw!app",
           "SoundcloudLtd.SoundCloud-MusicAudio_2xc63xn306dnw!App",
           "SoundcloudLtd.SoundCloud-MusicAudio_2xc63xn306dnw!APP",
-          "soundcloud.com-11A6A179_mz0ydhkgwkv3y!app",
+          "SoundcloudLtd.SoundCloud-MusicAudio_2xc63xn306dnw!app",
           "soundcloud.com-11A6A179_mz0ydhkgwkv3y!App",
           "soundcloud.com-11A6A179_mz0ydhkgwkv3y!APP",
+          "soundcloud.com-11A6A179_mz0ydhkgwkv3y!app",
           "SoundCloud.exe",
           "electron.app.SoundCloud"
         ],
@@ -5381,13 +5381,6 @@
             ]
           },
           {
-            "app_user_model_id": "SpotifyAB.SpotifyMusic_zpdnekdrzrea0!spotify",
-            "caveats": [
-              "advertisements_previous_and_next_controls_disabled",
-              "advertisements_distinct_metadata"
-            ]
-          },
-          {
             "app_user_model_id": "SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify",
             "caveats": [
               "advertisements_previous_and_next_controls_disabled",
@@ -5402,8 +5395,11 @@
             ]
           },
           {
-            "app_user_model_id": "open.spotify.com-D55111A4_nwqr74yvdh6rj!app",
-            "caveat": "advertisements_distinct_metadata"
+            "app_user_model_id": "SpotifyAB.SpotifyMusic_zpdnekdrzrea0!spotify",
+            "caveats": [
+              "advertisements_previous_and_next_controls_disabled",
+              "advertisements_distinct_metadata"
+            ]
           },
           {
             "app_user_model_id": "open.spotify.com-D55111A4_nwqr74yvdh6rj!App",
@@ -5411,6 +5407,10 @@
           },
           {
             "app_user_model_id": "open.spotify.com-D55111A4_nwqr74yvdh6rj!APP",
+            "caveat": "advertisements_distinct_metadata"
+          },
+          {
+            "app_user_model_id": "open.spotify.com-D55111A4_nwqr74yvdh6rj!app",
             "caveat": "advertisements_distinct_metadata"
           }
         ],
@@ -5872,9 +5872,9 @@
       "url": "https://trdo.net",
       "sources": {
         "win_smtc": [
-          "40087JoeFinApps.Trdo_kdbpvth5scec4!app",
           "40087JoeFinApps.Trdo_kdbpvth5scec4!App",
-          "40087JoeFinApps.Trdo_kdbpvth5scec4!APP"
+          "40087JoeFinApps.Trdo_kdbpvth5scec4!APP",
+          "40087JoeFinApps.Trdo_kdbpvth5scec4!app"
         ]
       },
       "attributes": {
@@ -6114,9 +6114,9 @@
       "sources": {
         "win_smtc": [
           "vlc.exe",
-          "VideoLAN.VLC_paz6r1rewnh0a!app",
           "VideoLAN.VLC_paz6r1rewnh0a!App",
-          "VideoLAN.VLC_paz6r1rewnh0a!APP"
+          "VideoLAN.VLC_paz6r1rewnh0a!APP",
+          "VideoLAN.VLC_paz6r1rewnh0a!app"
         ],
         "mac_bundle": [
           "org.videolan.vlc"
@@ -6279,9 +6279,9 @@
       "url": "https://en.wikipedia.org/wiki/Groove_Music",
       "sources": {
         "win_smtc": [
-          "Microsoft.ZuneMusic_8wekyb3d8bbwe!microsoft.zunemusic",
           "Microsoft.ZuneMusic_8wekyb3d8bbwe!Microsoft.ZuneMusic",
-          "Microsoft.ZuneMusic_8wekyb3d8bbwe!MICROSOFT.ZUNEMUSIC"
+          "Microsoft.ZuneMusic_8wekyb3d8bbwe!MICROSOFT.ZUNEMUSIC",
+          "Microsoft.ZuneMusic_8wekyb3d8bbwe!microsoft.zunemusic"
         ]
       },
       "attributes": {
@@ -6324,9 +6324,9 @@
       "url": "https://learn.microsoft.com/en-us/windows/android/wsa",
       "sources": {
         "win_smtc": [
-          "MicrosoftCorporationII.WindowsSubsystemForAndroid_8wekyb3d8bbwe!app",
           "MicrosoftCorporationII.WindowsSubsystemForAndroid_8wekyb3d8bbwe!App",
           "MicrosoftCorporationII.WindowsSubsystemForAndroid_8wekyb3d8bbwe!APP",
+          "MicrosoftCorporationII.WindowsSubsystemForAndroid_8wekyb3d8bbwe!app",
           "WsaClient.exe"
         ]
       },
@@ -6425,9 +6425,9 @@
       "url": "https://music.yandex.com",
       "sources": {
         "win_smtc": [
-          "A025C540.Yandex.Music_vfvw9svesycw6!app",
           "A025C540.Yandex.Music_vfvw9svesycw6!App",
           "A025C540.Yandex.Music_vfvw9svesycw6!APP",
+          "A025C540.Yandex.Music_vfvw9svesycw6!app",
           "ru.yandex.desktop.music",
           "\u042f\u043d\u0434\u0435\u043a\u0441 \u041c\u0443\u0437\u044b\u043a\u0430.exe"
         ],
@@ -6535,9 +6535,9 @@
         "win_smtc": [
           "YouTube.exe",
           "electron.app.YouTube",
-          "www.youtube.com-54E21B02_pd8mbgmqs65xy!app",
           "www.youtube.com-54E21B02_pd8mbgmqs65xy!App",
           "www.youtube.com-54E21B02_pd8mbgmqs65xy!APP",
+          "www.youtube.com-54E21B02_pd8mbgmqs65xy!app",
           "webcatalog-photon-youtube"
         ],
         "web_domain": [
@@ -6570,9 +6570,9 @@
           "YouTube Music.exe",
           "youtube-music-desktop-app.exe",
           "com.github.th-ch.youtube-music",
-          "music.youtube.com-5929F88E_vezhnr0wkvrcy!app",
           "music.youtube.com-5929F88E_vezhnr0wkvrcy!App",
           "music.youtube.com-5929F88E_vezhnr0wkvrcy!APP",
+          "music.youtube.com-5929F88E_vezhnr0wkvrcy!app",
           "com.squirrel.youtube_music_desktop_app.youtube-music-desktop-app",
           "electron.app.YouTube Music for Desktop",
           "electron.app.YouTube Music",
