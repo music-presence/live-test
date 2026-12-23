@@ -3218,6 +3218,30 @@
       }
     },
     {
+      "id": "spide",
+      "name": "Spide",
+      "url": "https://spidemusic.com",
+      "sources": {
+        "win_smtc": [
+          "ru.spide.desktop"
+        ],
+        "web_domain": [
+          "web.spidemusic.com"
+        ]
+      },
+      "attributes": {
+        "pure": true,
+        "service": false
+      },
+      "content": [
+        "audio",
+        "audio_music"
+      ],
+      "extra": {
+        "discord_application_id": "1585248666942447616"
+      }
+    },
+    {
       "id": "spotifast",
       "name": "Spotifast",
       "url": "https://spotifast.rocks",
@@ -7176,6 +7200,29 @@
         "type": "ico",
         "url": "https://music-presence.github.io/live-test/v4/icons/soundgrammy/tray-menu.18c89b531d6d.ico",
         "md5": "18c89b531d6db8f200444460626c2739"
+      }
+    ],
+    "spide": [
+      {
+        "label": "logo-128",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/spide/logo-128.4a182b4d5725.png"
+      },
+      {
+        "label": "discord-large-image",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/spide/discord-large-image.afc155a01ea3.png"
+      },
+      {
+        "label": "discord-small-image",
+        "type": "png",
+        "url": "https://music-presence.github.io/live-test/v4/icons/spide/discord-small-image.cd31b76ab91c.png"
+      },
+      {
+        "label": "tray-menu",
+        "type": "ico",
+        "url": "https://music-presence.github.io/live-test/v4/icons/spide/tray-menu.e54018b218b5.ico",
+        "md5": "e54018b218b526c2dfcc8bf35fc26e97"
       }
     ],
     "spotifast": [
